@@ -6,6 +6,14 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Heart, under Tabler's name: an outline heart, for TicketOps' favourite events (the heart on an
+  event card and the event page, and a customer's Favourites page). It swells about its centre on
+  hover, like a beat; the right lobe carries the cut on its upper shoulder, clear of the cusp. A
+  favourited heart is filled by the consumer's own CSS, so the drawing stays a stroke. 198 icons
+  in all.
+
 ## [0.7.0] - 2026-11-28
 
 ### Added
