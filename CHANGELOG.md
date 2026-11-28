@@ -6,6 +6,8 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-28
+
 ### Added
 
 - GiftCard, under Tabler's name: a card tied with a bow, for TicketOps' gift cards (the dashboard's
