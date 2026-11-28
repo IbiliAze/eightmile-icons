@@ -6,6 +6,13 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- GiftCard, under Tabler's name: a card tied with a bow, for TicketOps' gift cards (the dashboard's
+  Gift cards page, a customer's balance and the cart's switch). The bow springs about its knot on
+  hover; the card carries the cut on its top edge at the right, as CreditCard's does. 197 icons
+  in all.
+
 ## [0.6.0] - 2026-11-27
 
 ### Added
