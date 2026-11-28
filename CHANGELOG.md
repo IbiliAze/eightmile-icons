@@ -6,6 +6,8 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-11-28
+
 ### Added
 
 - Heart, under Tabler's name: an outline heart, for TicketOps' favourite events (the heart on an
