@@ -5,3 +5,4 @@ gallery.html
 *.tgz
 .DS_Store
 .ci/
+graphify-out/
