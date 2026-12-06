@@ -9,8 +9,15 @@ workflow:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
     - if: '$CI_COMMIT_TAG =~ /^v[0-9]/'
 
-# Every job runs on `app-primary`, a shell runner that ignores `image:`. The test job starts its own
-# Node container and runs in it; after_script removes it even when a step fails.
+# Both jobs run on the build runner (an Intel NUC, set up by ansible-ubuntu-runner), so a push's
+# tests and a release's publish take no CPU, memory or disk from `app-primary`, the host that serves
+# the sites. To run them on `app-primary` again, set BUILD_RUNNER_TAG to `app-primary`.
+#
+# Like `app-primary`, it is a shell runner, which ignores `image:`. Each job starts its own Node
+# container and runs in it; the test job's after_script removes its container even when a step
+# fails.
+variables:
+  BUILD_RUNNER_TAG: ibi-NUC8i7BEH-16GB-4vcpu-256GB
 
 # ---------------------------------------------------------------------------- test
 
@@ -18,7 +25,7 @@ workflow:
 # builds first, so the dist contract is checked against this job's own `dist`.
 test:
   stage: test
-  tags: [app-primary]
+  tags: [$BUILD_RUNNER_TAG]
   before_script:
     - |
       docker run -d --name "node-$CI_JOB_ID" -v "$CI_PROJECT_DIR":/app -w /app \
@@ -47,7 +54,7 @@ test:
 # this container does not have.
 publish:
   stage: publish
-  tags: [app-primary]
+  tags: [$BUILD_RUNNER_TAG]
   needs: [test]
   rules:
     - if: '$CI_COMMIT_TAG =~ /^v[0-9]/'
