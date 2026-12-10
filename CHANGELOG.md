@@ -6,6 +6,15 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Eight icons, under Tabler's names, so that the TradeOps staff area can draw only from this
+  package: Notebook (a ledger whose entries are written in again), Package (a parcel that hops as
+  it is set down), BuildingWarehouse (the top crate hops onto the stack), ClipboardCheck (a job
+  sheet whose tick redraws), Speakerphone (the horn buzzes and its sound goes out a beat behind),
+  Signature (written out again on its line, which carries the cut), Login (the arrow nudges in
+  through the door, Logout's mirror) and Eraser (scrubs along its line). 206 icons in all.
+
 ## [0.8.0] - 2026-11-28
 
 ### Added
