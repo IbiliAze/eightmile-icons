@@ -6,6 +6,8 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-18
+
 ### Added
 
 - Four icons, under Tabler's names, for the menu of Megalife's developer docs: Rocket (lifts off
