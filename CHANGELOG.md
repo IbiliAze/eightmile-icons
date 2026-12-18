@@ -6,6 +6,14 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Four icons, under Tabler's names, for the menu of Megalife's developer docs: Rocket (lifts off
+  up and to the right as its exhaust is drawn out behind it; the cut is on the body's right
+  shoulder), Alarm (the clock shakes on its feet and its bells ring a beat behind), Gauge (the
+  needle sweeps across the dial and settles) and Webhook (an event passes from node to node, each
+  popping in turn; the top node carries a narrow cut). 210 icons in all.
+
 ## [0.9.0] - 2026-12-10
 
 ### Added
