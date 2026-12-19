@@ -6,6 +6,8 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-19
+
 ### Added
 
 - Three icons, under Tabler's names, so that PencePal's web client and site can draw only from
