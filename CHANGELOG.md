@@ -6,6 +6,14 @@ All notable changes to `@eightmile/icons`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Three icons, under Tabler's names, so that PencePal's web client and site can draw only from
+  this package: Folder (lifts and tips back about its lower left corner, as if picked up; the cut
+  is on the top edge, right of the tab), Menu2 (its three lines nudge right in turn; the top line
+  carries the cut) and Camera (the lens blinks like a shutter; the cut is on the body's right
+  shoulder). 213 icons in all.
+
 ## [0.10.0] - 2026-12-18
 
 ### Added
